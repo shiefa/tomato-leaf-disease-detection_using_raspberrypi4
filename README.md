@@ -7,7 +7,7 @@ A system that detects tomato leaf diseases using machine learning. A Random Fore
 - [Demo video 2](demo_2.mp4)
 
 ## Report
-- [Project report (PDF)](Tomato_Leaf_Disease_Report.pdf)
+- [Project report (PDF)](MINI_PROJECT_FINAL_PHASE.pdf)
 - 
 
 ## Tools
