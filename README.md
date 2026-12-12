@@ -8,7 +8,8 @@ A system that detects tomato leaf diseases using machine learning. A Random Fore
 
 ## Report
 - [Project report (PDF)](MINI_PROJECT_FINAL_PHASE.pdf)
-- 
+- [Model training using random forest in python (ipynb)](tomato_disease_pi.ipynb)
+
 
 ## Tools
 Python, Machine Learning, OpenCV, Raspberry Pi
